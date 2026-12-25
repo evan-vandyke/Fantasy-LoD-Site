@@ -213,14 +213,17 @@
 
 <main class="wrap">
 <div class="week-head" data-live-year="2026" data-live-week="16"
-     data-live-state="preview">
+     data-live-state="live">
   <div>
     <h2>
-      Week 16    </h2>
+      Week 16      <span class="week-pill"
+            data-live="pill">Live</span>
+    </h2>
     <p class="sub"><span data-live="playing">
         2026 &middot;
         <span data-live="progress">
-          not kicked off. These are the fixtures.
+          6 starters on the field,
+          102 still to come.
         </span>
         Nothing here is a result yet.
       </span>
@@ -232,14 +235,32 @@
     </p>
   </div><p class="week-stamp">
     Scores as of
-    <time datetime="2026-12-24T17:38:01+00:00" data-relative>Thu 24 Dec, 12:38pm EST</time>
+    <time datetime="2026-12-25T02:58:03+00:00" data-relative>Thu 24 Dec, 9:58pm EST</time>
   </p>
 </div>
 
+<div class="grid">
+  <div class="card stat">
+    <div class="label">Highest so far</div>
+    <div class="value" data-live="high.score">0.00</div>
+    <div class="note" data-live="high.name">Adam</div>
+  </div>
+  <div class="card stat">
+    <div class="label">Closest game</div>
+    <div class="value" data-live="closest.margin">4.16</div>
+    <div class="note" data-live="closest.note">
+        projected &middot;
+        Jon and Sean level
+    </div>
+  </div>
+</div>
 
 <h2>The games</h2>
 <p class="sub">
-    Closest first. Projected is ESPN&rsquo;s figure for the whole week.
+    Closest projected finish first &mdash; a lead with nobody left to play is worth more
+    than a bigger one against four unplayed starters. The projection is what is on the
+    board plus what the starters who have not kicked off are projected for; a player
+    already on the field counts only for the points he has.
   Open a game for both lineups.
 </p>
 
@@ -251,19 +272,30 @@
         <span class="swatch" style="background: var(--mgr-jon, var(--accent))"></span>
         <span class="week-name">Jon</span>
         <span class="week-score" data-live="home.score">0.00</span>
-        <span class="week-proj">proj 116.92</span>
+        <span class="week-proj">
+          &rarr; <span data-live="home.finish">101.83</span>
+          <span class="week-left"><span data-live="home.left">8</span> left</span>
+        </span>
       </div>
       <div class="week-side" data-side="away">
         <span class="swatch" style="background: var(--mgr-sean, var(--accent))"></span>
         <span class="week-name">Sean</span>
         <span class="week-score" data-live="away.score">0.00</span>
-        <span class="week-proj">proj 114.42</span>
+        <span class="week-proj">
+          &rarr; <span data-live="away.finish">105.99</span>
+          <span class="week-left"><span data-live="away.left">8</span> left</span>
+        </span>
       </div>
       <p class="week-margin" data-live="margin">
-Playoff &middot;           not started
+Playoff &middot;           level
+            &middot; 8 left for Jon, 8 for Sean
       </p>
     </summary>
 
+    <div class="week-sparks">
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,4.0 144.0,4.0 180.0,4.0" fill="none" stroke="var(--mgr-jon, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="108.0" cy="4.0" r="2.8" fill="var(--mgr-jon, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-jon, var(--accent))"/></svg></div>
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-sean, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-sean, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-sean, var(--accent))"/></svg></div>
+    </div>
 
     <div class="week-rosters">
       <div class="week-roster">
@@ -313,14 +345,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">10.42</td>
             </tr>
-            <tr class="starter waiting" data-player="espn:4241478">
+            <tr class="starter" data-player="espn:4241478">
               <td class="slot" data-live="player.slot">WR</td>
               <td class="name">
                 DeVonta Smith<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">15.09</td>
             </tr>
             <tr class="starter waiting" data-player="espn:5083076">
@@ -423,14 +455,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">13.28</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4715355">
+            <tr class="bench" data-player="espn:4715355">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Darius Cooper<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">0.00</td>
             </tr>
             <tr class="bench waiting" data-player="espn:4361529">
@@ -513,14 +545,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">9.83</td>
             </tr>
-            <tr class="starter waiting" data-player="espn:4366031">
+            <tr class="starter" data-player="espn:4366031">
               <td class="slot" data-live="player.slot">RB/WR/TE</td>
               <td class="name">
                 Tank Dell<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">8.43</td>
             </tr>
             <tr class="starter waiting" data-player="espn:-16009">
@@ -563,14 +595,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">6.24</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4360698">
+            <tr class="bench" data-player="espn:4360698">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Joe Milton III<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">0.00</td>
             </tr>
             <tr class="bench waiting" data-player="espn:4432773">
@@ -628,370 +660,6 @@ Playoff &middot;           not started
       </div>
     </div>
   </details>
-  <details class="card week-game" data-home="espn:2117889138:2026:7" data-away="espn:2117889138:2026:1"
-           data-home-name="Beale" data-away-name="Adam">
-    <summary>
-      <div class="week-side" data-side="home">
-        <span class="swatch" style="background: var(--mgr-stephen, var(--accent))"></span>
-        <span class="week-name">Beale</span>
-        <span class="week-score" data-live="home.score">0.00</span>
-        <span class="week-proj">proj 134.83</span>
-      </div>
-      <div class="week-side" data-side="away">
-        <span class="swatch" style="background: var(--mgr-adam, var(--accent))"></span>
-        <span class="week-name">Adam</span>
-        <span class="week-score" data-live="away.score">0.00</span>
-        <span class="week-proj">proj 130.85</span>
-      </div>
-      <p class="week-margin" data-live="margin">
-Playoff &middot;           not started
-      </p>
-    </summary>
-
-
-    <div class="week-rosters">
-      <div class="week-roster">
-        <h4>Beale</h4>
-        <table>
-          <thead>
-            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
-          </thead>
-          <tbody>
-            <tr class="starter waiting" data-player="espn:3918298">
-              <td class="slot" data-live="player.slot">QB</td>
-              <td class="name">
-                Josh Allen<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">23.82</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4430807">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Bijan Robinson<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">18.61</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4567048">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Kenneth Walker III<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">19.52</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4701936">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Matthew Golden<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">16.51</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4870653">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                KC Concepcion<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">11.19</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:15847">
-              <td class="slot" data-live="player.slot">TE</td>
-              <td class="name">
-                Travis Kelce<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.00</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4432620">
-              <td class="slot" data-live="player.slot">RB/WR/TE</td>
-              <td class="name">
-                Parker Washington<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">16.72</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:-16026">
-              <td class="slot" data-live="player.slot">D/ST</td>
-              <td class="name">
-                Seahawks D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">7.04</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:2971573">
-              <td class="slot" data-live="player.slot">K</td>
-              <td class="name">
-                Ka&#39;imi Fairbairn<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.41</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:-16021">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Eagles D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">4.59</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:3054850">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Alvin Kamara<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">4.33</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4241474">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Brian Robinson Jr.<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">5.38</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4372016">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Jaylen Waddle<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.81</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4575131">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Jacory Croskey-Merritt<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.83</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4612826">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Ladd McConkey<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">13.42</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4832955">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Emmett Johnson<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">5.09</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="week-roster">
-        <h4>Adam</h4>
-        <table>
-          <thead>
-            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
-          </thead>
-          <tbody>
-            <tr class="starter waiting" data-player="espn:4685720">
-              <td class="slot" data-live="player.slot">QB</td>
-              <td class="name">
-                Bryce Young<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">17.98</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:3117251">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Christian McCaffrey<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">19.24</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4259545">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                D&#39;Andre Swift<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">15.91</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4248528">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Christian Watson<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">16.29</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4361370">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Chris Olave<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">15.45</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4431459">
-              <td class="slot" data-live="player.slot">TE</td>
-              <td class="name">
-                Tyler Warren<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">10.18</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4430871">
-              <td class="slot" data-live="player.slot">RB/WR/TE</td>
-              <td class="name">
-                Sean Tucker<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">17.94</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:-16025">
-              <td class="slot" data-live="player.slot">D/ST</td>
-              <td class="name">
-                49ers D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">5.19</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:3124679">
-              <td class="slot" data-live="player.slot">K</td>
-              <td class="name">
-                Jason Sanders<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.66</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:-16004">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Bengals D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">4.83</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:3042519">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Aaron Jones Sr.<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">10.53</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:3912547">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Sam Darnold<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">15.55</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:3916433">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Jakobi Meyers<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">11.53</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4258173">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Nico Collins<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.45</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4695883">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Jalen Coker<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">11.23</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4696044">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Kaelon Black<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">5.13</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </details>
   <details class="card week-game" data-home="espn:2117889138:2026:8" data-away="espn:2117889138:2026:5"
            data-home-name="Greg" data-away-name="Blunt">
     <summary>
@@ -999,19 +667,30 @@ Playoff &middot;           not started
         <span class="swatch" style="background: var(--mgr-greg, var(--accent))"></span>
         <span class="week-name">Greg</span>
         <span class="week-score" data-live="home.score">0.00</span>
-        <span class="week-proj">proj 119.10</span>
+        <span class="week-proj">
+          &rarr; <span data-live="home.finish">119.10</span>
+          <span class="week-left"><span data-live="home.left">9</span> left</span>
+        </span>
       </div>
       <div class="week-side" data-side="away">
         <span class="swatch" style="background: var(--mgr-andrew, var(--accent))"></span>
         <span class="week-name">Blunt</span>
         <span class="week-score" data-live="away.score">0.00</span>
-        <span class="week-proj">proj 123.52</span>
+        <span class="week-proj">
+          &rarr; <span data-live="away.finish">123.52</span>
+          <span class="week-left"><span data-live="away.left">9</span> left</span>
+        </span>
       </div>
       <p class="week-margin" data-live="margin">
-Playoff &middot;           not started
+Playoff &middot;           level
+            &middot; 9 left for Greg, 9 for Blunt
       </p>
     </summary>
 
+    <div class="week-sparks">
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-greg, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-greg, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-greg, var(--accent))"/></svg></div>
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-andrew, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-andrew, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-andrew, var(--accent))"/></svg></div>
+    </div>
 
     <div class="week-rosters">
       <div class="week-roster">
@@ -1301,14 +980,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">3.50</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4429059">
+            <tr class="bench" data-player="espn:4429059">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Woody Marks<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">10.21</td>
             </tr>
             <tr class="bench waiting" data-player="espn:4567750">
@@ -1351,14 +1030,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">12.71</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4870795">
+            <tr class="bench" data-player="espn:4870795">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Makai Lemon<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">7.49</td>
             </tr>
             <tr class="bench waiting" data-player="espn:4371733">
@@ -1376,6 +1055,766 @@ Playoff &middot;           not started
       </div>
     </div>
   </details>
+  <details class="card week-game" data-home="espn:2117889138:2026:7" data-away="espn:2117889138:2026:1"
+           data-home-name="Beale" data-away-name="Adam">
+    <summary>
+      <div class="week-side" data-side="home">
+        <span class="swatch" style="background: var(--mgr-stephen, var(--accent))"></span>
+        <span class="week-name">Beale</span>
+        <span class="week-score" data-live="home.score">0.00</span>
+        <span class="week-proj">
+          &rarr; <span data-live="home.finish">125.42</span>
+          <span class="week-left"><span data-live="home.left">8</span> left</span>
+        </span>
+      </div>
+      <div class="week-side" data-side="away">
+        <span class="swatch" style="background: var(--mgr-adam, var(--accent))"></span>
+        <span class="week-name">Adam</span>
+        <span class="week-score" data-live="away.score">0.00</span>
+        <span class="week-proj">
+          &rarr; <span data-live="away.finish">130.85</span>
+          <span class="week-left"><span data-live="away.left">9</span> left</span>
+        </span>
+      </div>
+      <p class="week-margin" data-live="margin">
+Playoff &middot;           level
+            &middot; 8 left for Beale, 9 for Adam
+      </p>
+    </summary>
+
+    <div class="week-sparks">
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,22.0 108.0,22.0 144.0,28.0 180.0,4.0" fill="none" stroke="var(--mgr-stephen, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="180.0" cy="4.0" r="2.8" fill="var(--mgr-stephen, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-stephen, var(--accent))"/></svg></div>
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-adam, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-adam, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-adam, var(--accent))"/></svg></div>
+    </div>
+
+    <div class="week-rosters">
+      <div class="week-roster">
+        <h4>Beale</h4>
+        <table>
+          <thead>
+            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
+          </thead>
+          <tbody>
+            <tr class="starter waiting" data-player="espn:3918298">
+              <td class="slot" data-live="player.slot">QB</td>
+              <td class="name">
+                Josh Allen<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">23.82</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4430807">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Bijan Robinson<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">18.61</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4567048">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Kenneth Walker III<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">19.52</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4701936">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Matthew Golden<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">16.51</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4870653">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                KC Concepcion<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">11.19</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:15847">
+              <td class="slot" data-live="player.slot">TE</td>
+              <td class="name">
+                Travis Kelce<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">12.00</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4432620">
+              <td class="slot" data-live="player.slot">RB/WR/TE</td>
+              <td class="name">
+                Parker Washington<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">16.72</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:-16026">
+              <td class="slot" data-live="player.slot">D/ST</td>
+              <td class="name">
+                Seahawks D/ST<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">7.04</td>
+            </tr>
+            <tr class="starter" data-player="espn:2971573">
+              <td class="slot" data-live="player.slot">K</td>
+              <td class="name">
+                Ka&#39;imi Fairbairn<span data-live="player.flag">
+<span class="week-flag on">on now</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points">0.00</td>
+              <td class="num dim">9.41</td>
+            </tr>
+            <tr class="bench" data-player="espn:-16021">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Eagles D/ST<span data-live="player.flag">
+<span class="week-flag on">on now</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points">0.00</td>
+              <td class="num dim">4.59</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:3054850">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Alvin Kamara<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">4.33</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4241474">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Brian Robinson Jr.<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">5.38</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4372016">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Jaylen Waddle<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.81</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4575131">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Jacory Croskey-Merritt<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.83</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4612826">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Ladd McConkey<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">13.42</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4832955">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Emmett Johnson<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">5.09</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="week-roster">
+        <h4>Adam</h4>
+        <table>
+          <thead>
+            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
+          </thead>
+          <tbody>
+            <tr class="starter waiting" data-player="espn:4685720">
+              <td class="slot" data-live="player.slot">QB</td>
+              <td class="name">
+                Bryce Young<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">17.98</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:3117251">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Christian McCaffrey<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">19.24</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4259545">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                D&#39;Andre Swift<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">15.91</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4248528">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Christian Watson<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">16.29</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4361370">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Chris Olave<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">15.45</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4431459">
+              <td class="slot" data-live="player.slot">TE</td>
+              <td class="name">
+                Tyler Warren<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">10.18</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4430871">
+              <td class="slot" data-live="player.slot">RB/WR/TE</td>
+              <td class="name">
+                Sean Tucker<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">17.94</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:-16025">
+              <td class="slot" data-live="player.slot">D/ST</td>
+              <td class="name">
+                49ers D/ST<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">5.19</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:3124679">
+              <td class="slot" data-live="player.slot">K</td>
+              <td class="name">
+                Jason Sanders<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">12.66</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:-16004">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Bengals D/ST<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">4.83</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:3042519">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Aaron Jones Sr.<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">10.53</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:3912547">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Sam Darnold<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">15.55</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:3916433">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Jakobi Meyers<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">11.53</td>
+            </tr>
+            <tr class="bench" data-player="espn:4258173">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Nico Collins<span data-live="player.flag">
+<span class="week-flag on">on now</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points">0.00</td>
+              <td class="num dim">12.45</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4695883">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Jalen Coker<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">11.23</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4696044">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Kaelon Black<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">5.13</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </details>
+  <details class="card week-game" data-home="espn:2117889138:2026:12" data-away="espn:2117889138:2026:11"
+           data-home-name="Josh" data-away-name="Nic">
+    <summary>
+      <div class="week-side" data-side="home">
+        <span class="swatch" style="background: var(--mgr-josh, var(--accent))"></span>
+        <span class="week-name">Josh</span>
+        <span class="week-score" data-live="home.score">0.00</span>
+        <span class="week-proj">
+          &rarr; <span data-live="home.finish">104.92</span>
+          <span class="week-left"><span data-live="home.left">8</span> left</span>
+        </span>
+      </div>
+      <div class="week-side" data-side="away">
+        <span class="swatch" style="background: var(--mgr-nic, var(--accent))"></span>
+        <span class="week-name">Nic</span>
+        <span class="week-score" data-live="away.score">0.00</span>
+        <span class="week-proj">
+          &rarr; <span data-live="away.finish">114.00</span>
+          <span class="week-left"><span data-live="away.left">8</span> left</span>
+        </span>
+      </div>
+      <p class="week-margin" data-live="margin">
+Playoff &middot;           level
+            &middot; 8 left for Josh, 8 for Nic
+      </p>
+    </summary>
+
+    <div class="week-sparks">
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,6.2 72.0,6.2 108.0,8.4 144.0,4.0 180.0,4.0" fill="none" stroke="var(--mgr-josh, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="144.0" cy="4.0" r="2.8" fill="var(--mgr-josh, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-josh, var(--accent))"/></svg></div>
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,26.6 72.0,8.3 108.0,8.0 144.0,6.7 180.0,4.0" fill="none" stroke="var(--mgr-nic, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="180.0" cy="4.0" r="2.8" fill="var(--mgr-nic, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-nic, var(--accent))"/></svg></div>
+    </div>
+
+    <div class="week-rosters">
+      <div class="week-roster">
+        <h4>Josh</h4>
+        <table>
+          <thead>
+            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
+          </thead>
+          <tbody>
+            <tr class="starter waiting" data-player="espn:3915511">
+              <td class="slot" data-live="player.slot">QB</td>
+              <td class="name">
+                Joe Burrow<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">22.94</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4569987">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Jaylen Warren<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">14.01</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:5081397">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Dylan Sampson<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">8.66</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:3126486">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Deebo Samuel Sr.<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">12.63</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4430878">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Jaxon Smith-Njigba<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">19.95</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4360248">
+              <td class="slot" data-live="player.slot">TE</td>
+              <td class="name">
+                Kyle Pitts Sr.<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">7.65</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4696981">
+              <td class="slot" data-live="player.slot">RB/WR/TE</td>
+              <td class="name">
+                Cam Skattebo<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.90</td>
+            </tr>
+            <tr class="starter" data-player="espn:-16034">
+              <td class="slot" data-live="player.slot">D/ST</td>
+              <td class="name">
+                Texans D/ST<span data-live="player.flag">
+<span class="week-flag on">on now</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points">0.00</td>
+              <td class="num dim">7.33</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:2473037">
+              <td class="slot" data-live="player.slot">K</td>
+              <td class="name">
+                Jason Myers<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.17</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:-16020">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Jets D/ST<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">6.92</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:12483">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Matthew Stafford<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">12.40</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:17427">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Cairo Santos<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.68</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:3046439">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Hunter Henry<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">8.23</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4038815">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Rico Dowdle<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.65</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4682648">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Malachi Fields<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">7.61</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4710855">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Konata Mumpfield<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">9.01</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:16800">
+              <td class="slot" data-live="player.slot">IR</td>
+              <td class="name">
+                Davante Adams<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">0.00</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="week-roster">
+        <h4>Nic</h4>
+        <table>
+          <thead>
+            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
+          </thead>
+          <tbody>
+            <tr class="starter" data-player="espn:4432577">
+              <td class="slot" data-live="player.slot">QB</td>
+              <td class="name">
+                C.J. Stroud<span data-live="player.flag">
+<span class="week-flag on">on now</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points">0.00</td>
+              <td class="num dim">20.87</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4429096">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Blake Corum<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">16.36</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4429795">
+              <td class="slot" data-live="player.slot">RB</td>
+              <td class="name">
+                Jahmyr Gibbs<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">26.49</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:16737">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Mike Evans<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">12.41</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4239993">
+              <td class="slot" data-live="player.slot">WR</td>
+              <td class="name">
+                Tee Higgins<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">13.96</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4361307">
+              <td class="slot" data-live="player.slot">TE</td>
+              <td class="name">
+                Trey McBride<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">14.65</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4426354">
+              <td class="slot" data-live="player.slot">RB/WR/TE</td>
+              <td class="name">
+                George Pickens<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">14.51</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:-16033">
+              <td class="slot" data-live="player.slot">D/ST</td>
+              <td class="name">
+                Ravens D/ST<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">6.68</td>
+            </tr>
+            <tr class="starter waiting" data-player="espn:4258620">
+              <td class="slot" data-live="player.slot">K</td>
+              <td class="name">
+                Andre Szmyt<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">8.95</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:2577417">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Dak Prescott<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">21.20</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4360569">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Jordan Mason<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">7.92</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4360635">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Chig Okonkwo<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">6.80</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4608686">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Kyle Monangai<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">11.19</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4685702">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Quinshon Judkins<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">12.22</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4871023">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Carnell Tate<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">0.00</td>
+            </tr>
+            <tr class="bench waiting" data-player="espn:4912274">
+              <td class="slot" data-live="player.slot">BE</td>
+              <td class="name">
+                Sione Vaki<span data-live="player.flag">
+<span class="week-flag">to play</span>
+                </span>
+              </td>
+              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num dim">2.52</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </details>
   <details class="card week-game" data-home="espn:2117889138:2026:2" data-away="espn:2117889138:2026:6"
            data-home-name="L.J." data-away-name="Ben">
     <summary>
@@ -1383,19 +1822,30 @@ Playoff &middot;           not started
         <span class="swatch" style="background: var(--mgr-larry, var(--accent))"></span>
         <span class="week-name">L.J.</span>
         <span class="week-score" data-live="home.score">0.00</span>
-        <span class="week-proj">proj 120.65</span>
+        <span class="week-proj">
+          &rarr; <span data-live="home.finish">120.65</span>
+          <span class="week-left"><span data-live="home.left">9</span> left</span>
+        </span>
       </div>
       <div class="week-side" data-side="away">
         <span class="swatch" style="background: var(--mgr-ben, var(--accent))"></span>
         <span class="week-name">Ben</span>
         <span class="week-score" data-live="away.score">0.00</span>
-        <span class="week-proj">proj 109.48</span>
+        <span class="week-proj">
+          &rarr; <span data-live="away.finish">109.48</span>
+          <span class="week-left"><span data-live="away.left">9</span> left</span>
+        </span>
       </div>
       <p class="week-margin" data-live="margin">
-Playoff &middot;           not started
+Playoff &middot;           level
+            &middot; 9 left for L.J., 9 for Ben
       </p>
     </summary>
 
+    <div class="week-sparks">
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-larry, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-larry, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-larry, var(--accent))"/></svg></div>
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-ben, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-ben, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-ben, var(--accent))"/></svg></div>
+    </div>
 
     <div class="week-rosters">
       <div class="week-roster">
@@ -1750,380 +2200,6 @@ Playoff &middot;           not started
       </div>
     </div>
   </details>
-  <details class="card week-game" data-home="espn:2117889138:2026:12" data-away="espn:2117889138:2026:11"
-           data-home-name="Josh" data-away-name="Nic">
-    <summary>
-      <div class="week-side" data-side="home">
-        <span class="swatch" style="background: var(--mgr-josh, var(--accent))"></span>
-        <span class="week-name">Josh</span>
-        <span class="week-score" data-live="home.score">0.00</span>
-        <span class="week-proj">proj 112.34</span>
-      </div>
-      <div class="week-side" data-side="away">
-        <span class="swatch" style="background: var(--mgr-nic, var(--accent))"></span>
-        <span class="week-name">Nic</span>
-        <span class="week-score" data-live="away.score">0.00</span>
-        <span class="week-proj">proj 134.87</span>
-      </div>
-      <p class="week-margin" data-live="margin">
-Playoff &middot;           not started
-      </p>
-    </summary>
-
-
-    <div class="week-rosters">
-      <div class="week-roster">
-        <h4>Josh</h4>
-        <table>
-          <thead>
-            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
-          </thead>
-          <tbody>
-            <tr class="starter waiting" data-player="espn:3915511">
-              <td class="slot" data-live="player.slot">QB</td>
-              <td class="name">
-                Joe Burrow<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">22.94</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4569987">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Jaylen Warren<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">14.01</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:5081397">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Dylan Sampson<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">8.66</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:3126486">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Deebo Samuel Sr.<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.63</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4430878">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Jaxon Smith-Njigba<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">19.95</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4360248">
-              <td class="slot" data-live="player.slot">TE</td>
-              <td class="name">
-                Kyle Pitts Sr.<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">7.65</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4696981">
-              <td class="slot" data-live="player.slot">RB/WR/TE</td>
-              <td class="name">
-                Cam Skattebo<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.90</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:-16020">
-              <td class="slot" data-live="player.slot">D/ST</td>
-              <td class="name">
-                Jets D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">6.92</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:17427">
-              <td class="slot" data-live="player.slot">K</td>
-              <td class="name">
-                Cairo Santos<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.68</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:-16034">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Texans D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">7.33</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:12483">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Matthew Stafford<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.40</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:2473037">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Jason Myers<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.17</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:3046439">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Hunter Henry<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">8.23</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4038815">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Rico Dowdle<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.65</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4682648">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Malachi Fields<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">7.61</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4710855">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Konata Mumpfield<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">9.01</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:16800">
-              <td class="slot" data-live="player.slot">IR</td>
-              <td class="name">
-                Davante Adams<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">0.00</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="week-roster">
-        <h4>Nic</h4>
-        <table>
-          <thead>
-            <tr><th></th><th>Player</th><th class="num">Pts</th><th class="num">Proj</th></tr>
-          </thead>
-          <tbody>
-            <tr class="starter waiting" data-player="espn:4432577">
-              <td class="slot" data-live="player.slot">QB</td>
-              <td class="name">
-                C.J. Stroud<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">20.87</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4429096">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Blake Corum<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">16.36</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4429795">
-              <td class="slot" data-live="player.slot">RB</td>
-              <td class="name">
-                Jahmyr Gibbs<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">26.49</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:16737">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Mike Evans<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.41</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4239993">
-              <td class="slot" data-live="player.slot">WR</td>
-              <td class="name">
-                Tee Higgins<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">13.96</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4361307">
-              <td class="slot" data-live="player.slot">TE</td>
-              <td class="name">
-                Trey McBride<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">14.65</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4426354">
-              <td class="slot" data-live="player.slot">RB/WR/TE</td>
-              <td class="name">
-                George Pickens<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">14.51</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:-16033">
-              <td class="slot" data-live="player.slot">D/ST</td>
-              <td class="name">
-                Ravens D/ST<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">6.68</td>
-            </tr>
-            <tr class="starter waiting" data-player="espn:4258620">
-              <td class="slot" data-live="player.slot">K</td>
-              <td class="name">
-                Andre Szmyt<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">8.95</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:2577417">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Dak Prescott<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">21.20</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4360569">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Jordan Mason<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">7.92</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4360635">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Chig Okonkwo<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">6.80</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4608686">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Kyle Monangai<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">11.19</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4685702">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Quinshon Judkins<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">12.22</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4871023">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Carnell Tate<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">0.00</td>
-            </tr>
-            <tr class="bench waiting" data-player="espn:4912274">
-              <td class="slot" data-live="player.slot">BE</td>
-              <td class="name">
-                Sione Vaki<span data-live="player.flag">
-<span class="week-flag">to play</span>
-                </span>
-              </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
-              <td class="num dim">2.52</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </details>
   <details class="card week-game" data-home="espn:2117889138:2026:9" data-away="espn:2117889138:2026:4"
            data-home-name="Stew" data-away-name="Evan">
     <summary>
@@ -2131,19 +2207,30 @@ Playoff &middot;           not started
         <span class="swatch" style="background: var(--mgr-stew, var(--accent))"></span>
         <span class="week-name">Stew</span>
         <span class="week-score" data-live="home.score">0.00</span>
-        <span class="week-proj">proj 121.89</span>
+        <span class="week-proj">
+          &rarr; <span data-live="home.finish">110.27</span>
+          <span class="week-left"><span data-live="home.left">8</span> left</span>
+        </span>
       </div>
       <div class="week-side" data-side="away">
         <span class="swatch" style="background: var(--mgr-evan, var(--accent))"></span>
         <span class="week-name">Evan</span>
         <span class="week-score" data-live="away.score">0.00</span>
-        <span class="week-proj">proj 94.57</span>
+        <span class="week-proj">
+          &rarr; <span data-live="away.finish">94.57</span>
+          <span class="week-left"><span data-live="away.left">9</span> left</span>
+        </span>
       </div>
       <p class="week-margin" data-live="margin">
-Playoff &middot;           not started
+Playoff &middot;           level
+            &middot; 8 left for Stew, 9 for Evan
       </p>
     </summary>
 
+    <div class="week-sparks">
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,25.9 72.0,23.4 108.0,4.6 144.0,4.0 180.0,4.0" fill="none" stroke="var(--mgr-stew, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="144.0" cy="4.0" r="2.8" fill="var(--mgr-stew, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-stew, var(--accent))"/></svg></div>
+      <div><svg class="spark" viewBox="0 0 180 32" width="180" height="32" role="img" aria-label="Weekly scores"><polyline points="0.0,28.0 36.0,28.0 72.0,28.0 108.0,28.0 144.0,28.0 180.0,28.0" fill="none" stroke="var(--mgr-evan, var(--accent))" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-evan, var(--accent))"/><circle cx="0.0" cy="28.0" r="2.8" fill="var(--mgr-evan, var(--accent))"/></svg></div>
+    </div>
 
     <div class="week-rosters">
       <div class="week-roster">
@@ -2213,14 +2300,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">11.57</td>
             </tr>
-            <tr class="starter waiting" data-player="espn:4429013">
+            <tr class="starter" data-player="espn:4429013">
               <td class="slot" data-live="player.slot">RB/WR/TE</td>
               <td class="name">
                 Tank Bigsby<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">11.62</td>
             </tr>
             <tr class="starter waiting" data-player="espn:-16005">
@@ -2263,14 +2350,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">5.04</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:3117256">
+            <tr class="bench" data-player="espn:3117256">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Dalton Schultz<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">7.74</td>
             </tr>
             <tr class="bench waiting" data-player="espn:4426338">
@@ -2283,24 +2370,24 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">20.58</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4432708">
+            <tr class="bench" data-player="espn:4432708">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Marvin Harrison Jr.<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">8.77</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4686422">
+            <tr class="bench" data-player="espn:4686422">
               <td class="slot" data-live="player.slot">BE</td>
               <td class="name">
                 Xavier Hutchinson<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">9.08</td>
             </tr>
             <tr class="bench waiting" data-player="espn:4832800">
@@ -2313,14 +2400,14 @@ Playoff &middot;           not started
               <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
               <td class="num dim">11.56</td>
             </tr>
-            <tr class="bench waiting" data-player="espn:4035538">
+            <tr class="bench" data-player="espn:4035538">
               <td class="slot" data-live="player.slot">IR</td>
               <td class="name">
                 David Montgomery<span data-live="player.flag">
-<span class="week-flag">to play</span>
+<span class="week-flag on">on now</span>
                 </span>
               </td>
-              <td class="num" data-live="player.points"><span class="dim">&ndash;</span></td>
+              <td class="num" data-live="player.points">0.00</td>
               <td class="num dim">0.00</td>
             </tr>
           </tbody>
@@ -2500,10 +2587,10 @@ Playoff &middot;           not started
   </details>
 </div>
 
-<h2>The table</h2>
+<h2>If the week ended now</h2>
 <p class="sub">
-    Regular-season record through every finished week. Nothing in week 16 counts
-    towards it yet.
+    Regular-season record with this week counted as it currently stands. Whoever is ahead
+    is credited with the win, which is a statement about right now and not about Tuesday.
 The line marks the 6 who would make the playoffs.</p>
 <div class="card scroll">
 <table>
@@ -2674,98 +2761,6 @@ The line marks the 6 who would make the playoffs.</p>
 </table>
 </div>
 
-<h2>Week 15, settled</h2>
-<p class="sub">
-  The week the league has just rolled past. Every game in it is final and its trophies
-  are frozen, so nothing below is provisional.
-</p>
-<div class="card scroll">
-<table>
-  <thead>
-    <tr><th>Winner</th><th class="num">Score</th><th></th><th>Loser</th><th class="num">Score</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td class="name">Adam</td>
-      <td class="num">158.40</td>
-      <td class="dim">beat</td>
-      <td class="name">Nic</td>
-      <td class="num">154.04</td>
-    </tr>
-    <tr>
-      <td class="name">Evan</td>
-      <td class="num">87.88</td>
-      <td class="dim">beat</td>
-      <td class="name">L.J.</td>
-      <td class="num">79.78</td>
-    </tr>
-    <tr>
-      <td class="name">Blunt</td>
-      <td class="num">124.68</td>
-      <td class="dim">beat</td>
-      <td class="name">Josh</td>
-      <td class="num">110.18</td>
-    </tr>
-    <tr>
-      <td class="name">Sean</td>
-      <td class="num">131.76</td>
-      <td class="dim">beat</td>
-      <td class="name">Ben</td>
-      <td class="num">100.36</td>
-    </tr>
-    <tr>
-      <td class="name">Stew</td>
-      <td class="num">160.24</td>
-      <td class="dim">beat</td>
-      <td class="name">Jon</td>
-      <td class="num">124.90</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<div class="grid">
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">🏆</span>Team of the Week</div>
-    <div class="award-winner"><a href="managers/mgr_stew.html">Stew</a></div>
-    <p class="award-blurb">160.24 points — the highest score of the week.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">💩</span>Team of the Weak</div>
-    <div class="award-winner"><a href="managers/mgr_larry.html">L.J.</a></div>
-    <p class="award-blurb">79.78 points. Somebody had to.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">🔥</span>Player of the Week</div>
-    <div class="award-winner"><a href="managers/mgr_stephen.html">Beale</a></div>
-    <p class="award-blurb">Josh Allen put 40.54 on the board for Beale.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">🧊</span>Biggest Dud</div>
-    <div class="award-winner"><a href="managers/mgr_evan.html">Evan</a></div>
-    <p class="award-blurb">Baker Mayfield was projected for 21.71 and returned 3.88.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">🧠</span>Big-Brain Start</div>
-    <div class="award-winner"><a href="managers/mgr_josh.html">Josh</a></div>
-    <p class="award-blurb">Started Cam Skattebo over a bench player projected higher, and got 19.20 against a projection of 9.89.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">🤡</span>Clown Move</div>
-    <div class="award-winner"><a href="managers/mgr_larry.html">L.J.</a></div>
-    <p class="award-blurb">Benched Caleb Williams (34.54) and started Jared Goff (6.58) at QB.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">🪑</span>Best Bench of the Week</div>
-    <div class="award-winner"><a href="managers/mgr_larry.html">L.J.</a></div>
-    <p class="award-blurb">Left 48.86 on the bench — scored 79.78 with 128.64 on the roster.</p>
-  </div>
-  <div class="card award">
-    <div class="award-head"><span class="award-emoji">💀</span>RIP to Whoever Played Him</div>
-    <div class="award-winner"><a href="managers/mgr_jon.html">Jon</a></div>
-    <p class="award-blurb">Ran into Stew&#39;s 160.24 and lost by 35.34.</p>
-  </div>
-</div>
 
 <p class="section-note">
   Records, trophies and every all-time list count finished weeks only. Nothing on this
@@ -2774,7 +2769,7 @@ The line marks the 6 who would make the playoffs.</p>
 </p>
 
 <footer>
-  <p>Built 24 Dec 2026 from 473 games. Records follow the manager, not the team name.</p>
+  <p>Built 25 Dec 2026 from 473 games. Records follow the manager, not the team name.</p>
   <p>Scores come from ESPN. Playoff rounds that span two weeks are marked, and excluded from single&#8209;week records.</p>
 </footer>
 </main>
